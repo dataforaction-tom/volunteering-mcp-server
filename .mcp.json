@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "volunteering": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "C:/Users/tom/volunteeringdata-mcpserver"
+    }
+  }
+}
